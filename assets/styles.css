@@ -1,0 +1,360 @@
+
+/* Definimos variables CSS para los colores principales */
+:root {
+    --color-main: #ff9f43;       /* Naranja cálido (color principal) */
+    --color-main-dark: #e67e22;  /* Naranja más oscuro para hover */
+    --color-accent: #ff6b6b;     /* Rojo suave para detalles */
+    --color-bg: #f1fff3;         /* Verde muy claro de fondo general */
+    --color-bg-alt: #e5f7e9;     /* Verde alternativo para secciones */
+    --color-text: #333333;       /* Color principal del texto */
+    --color-muted: #777777;      /* Texto apagado / secundario */
+}
+
+/* Estilos globales del body */
+body {
+    background-color: var(--color-bg);   /* Fondo verde claro general */
+    color: var(--color-text);            /* Color de texto principal */
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    /* Usamos una fuente de sistema, limpia y moderna */
+    padding-top: 70px;
+    /* Espacio superior para compensar el navbar fijo */
+}
+
+/* Quitamos subrayado y color azul por defecto en los links, y aplicamos transición suave */
+a {
+    text-decoration: none; /* Sin subrayado por defecto */
+    color: inherit;        /* Toma el color del elemento padre */
+    transition: color 0.2s ease-in-out;
+    /* Suaviza el cambio de color al hacer hover */
+}
+
+/* Cambiamos ligeramente el color al pasar el mouse sobre links genéricos */
+a:hover {
+    color: var(--color-main); /* Cambia al color principal */
+}
+
+
+
+/* Estilo extra para el icono del logo */
+.logo-icon {
+    font-size: 1.6rem;          /* Aumentamos el tamaño del emoji */
+}
+
+/* Sombra suave y borde inferior muy sutil para la navbar */
+.navbar {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.03); /* Línea muy suave */
+}
+
+/* Color de link activo en la navbar */
+.navbar .nav-link.active {
+    color: var(--color-main-dark) !important; /* Resaltamos con el color principal oscuro */
+    font-weight: 600;                          /* Un poquito más grueso */
+}
+
+/* Color de los links del navbar en general */
+.navbar .nav-link {
+    color: #555555;            /* Gris medio */
+    margin-left: 0.5rem;       /* Separación horizontal entre los links */
+}
+
+/* Cambiamos color al hacer hover en los links del menú */
+.navbar .nav-link:hover {
+    color: var(--color-main) !important; /* Color principal en hover */
+}
+
+
+
+/* Sección hero: alto mínimo para ocupar buena parte de la pantalla */
+#hero {
+    min-height: 75vh; /* 75% del alto visible */
+}
+
+/* Tarjeta que envuelve la imagen del hero */
+.hero-card {
+    background: #ffffff;                         /* Fondo blanco */
+    padding: 1rem;                               /* Espacio interno */
+    border-radius: 1.5rem;                       /* Bordes redondeados */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06); /* Sombra suave para dar profundidad */
+}
+
+/* Imagen principal del hero */
+.hero-image {
+    object-fit: cover; /* Ajusta la imagen sin deformarla */
+    max-height: 320px; /* Altura máxima para no desbordar demasiado */
+    width: 100%;       /* Ocupa todo el ancho del contenedor */
+}
+
+/* Texto pequeño debajo de la imagen en el hero */
+.hero-tag {
+    font-size: 0.9rem;        /* Tamaño de texto pequeño */
+    color: var(--color-muted);/* Color de texto apagado */
+}
+
+
+
+/* Botón principal reutilizable */
+.btn-main {
+    background-color: var(--color-main);   /* Fondo naranja principal */
+    border-color: var(--color-main);       /* Borde del mismo color */
+    color: #ffffff;                        /* Texto blanco */
+    font-weight: 600;                      /* Texto un poco más grueso */
+    border-radius: 999px;                  /* Bordes muy redondeados (pill) */
+    padding: 0.6rem 1.4rem;                /* Tamaño del botón */
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    /* Transición suave en color y escala */
+}
+
+/* Estado hover del botón principal */
+.btn-main:hover {
+    background-color: var(--color-main-dark); /* Color más oscuro al pasar el mouse */
+    border-color: var(--color-main-dark);     /* Borde acompaña el cambio */
+    transform: translateY(-1px);              /* Sube 1px para efecto de clic suave */
+}
+
+/* Botón secundario (contorno) */
+.btn-outline-main {
+    background-color: transparent;        /* Sin fondo sólido */
+    border: 2px solid var(--color-main); /* Borde naranja */
+    color: var(--color-main);            /* Texto naranja */
+    font-weight: 600;                    /* Texto grueso */
+    border-radius: 999px;                /* Bordes redondeados */
+    padding: 0.6rem 1.4rem;              /* Tamaño del botón */
+    transition: background-color 0.2s ease, color 0.2s ease;
+    /* Transición suave en color y fondo */
+}
+
+/* Hover del botón secundario */
+.btn-outline-main:hover {
+    background-color: var(--color-main); /* Rellena el botón */
+    color: #ffffff;                      /* Texto blanco */
+}
+
+
+
+/* Estilo general para títulos de sección */
+.section-title {
+    font-weight: 700;               /* Título más fuerte */
+    font-size: 1.8rem;              /* Tamaño de fuente */
+    margin-bottom: 0.4rem;          /* Pequeño espacio inferior */
+}
+
+/* Subtítulos de sección */
+.section-subtitle {
+    color: var(--color-muted);      /* Color de texto apagado */
+    max-width: 700px;               /* Máximo ancho para no ser tan largos */
+    margin: 0 auto;                 /* Centramos horizontalmente */
+}
+
+
+
+/* Card de la receta con efectos suaves */
+.recipe-card {
+    border: none;                                  /* Sin borde por defecto */
+    border-radius: 1rem;                           /* Bordes redondeados */
+    overflow: hidden;                              /* Esconde lo que se salga, mantiene bordes redondos */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);   /* Sombra suave */
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    /* Transición suave en posición y sombra */
+}
+
+/* Efecto al pasar el mouse por encima de la card */
+.recipe-card:hover {
+    transform: translateY(-4px);                   /* Se eleva 4px */
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.08);   /* Sombra un poco más fuerte */
+}
+
+/* Imagen superior de la card para que tenga altura consistente */
+.recipe-card img {
+    height: 200px;              /* Altura fija */
+    object-fit: cover;          /* Ajuste sin deformar la imagen */
+}
+
+/* Título de la card */
+.recipe-card .card-title {
+    font-weight: 700;                           /* Más grueso */
+}
+
+/* Texto dentro de la card */
+.recipe-card .card-text {
+    font-size: 0.95rem;                         /* Un pelín más pequeño */
+}
+
+/* Footer de la card */
+.recipe-card .card-footer {
+    background-color: #fafafa;                  /* Fondo muy clarito */
+    border-top: 1px solid rgba(0, 0, 0, 0.04);  /* Línea superior suave */
+}
+
+
+
+/* Clase reutilizable para secciones con fondo verde alternativo */
+.bg-light-green-alt {
+    background-color: var(--color-bg-alt); /* Color de fondo alternativo */
+}
+
+
+/* Ajustes a las captions del carrusel */
+.carousel-caption {
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.1)
+    );                               /* Fondo degradado oscuro para legibilidad del texto */
+    padding: 1.5rem;                 /* Espacio interno */
+    border-radius: 0.75rem;          /* Bordes redondeados en el contenedor del texto */
+}
+
+/* Título del texto del carrusel */
+.carousel-caption h5 {
+    font-weight: 700;        /* Texto más fuerte */
+}
+
+/* Párrafo del carrusel */
+.carousel-caption p {
+    font-size: 0.95rem;      /* Tamaño algo pequeño pero legible */
+}
+
+
+
+/* Contenedor de cada slide del carrusel */
+#carouselRecetas .carousel-item {
+    max-height: 420px;   /* Altura máxima del carrusel (ajusta a tu gusto) */
+}
+
+/* Imagen dentro de cada slide */
+#carouselRecetas .carousel-item img {
+    height: 420px;       /* Todas las imágenes tendrán la misma altura */
+    width: 100%;         /* Ocupan todo el ancho del carrusel */
+    object-fit: cover;   /* Recorta la imagen para que llene el espacio sin deformarse */
+}
+
+
+/* Imagen dentro del carrusel para limitar su altura 
+/* Caja de información con fondo y borde suave */
+.info-box {
+    background-color: #ffffff;              /* Fondo blanco */
+    border-radius: 1rem;                    /* Bordes redondeados */
+    border: 1px solid rgba(0, 0, 0, 0.04);  /* Borde muy suave */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05); /* Sombra suave */
+}
+
+/* Lista dentro de la info-box */
+.info-box ul {
+    padding-left: 1.2rem;   /* Espacio para la viñeta de la lista */
+}
+
+/* Cada ítem de la lista */
+.info-box li {
+    margin-bottom: 0.4rem;  /* Espacio inferior entre ítems */
+}
+
+
+
+/* Caja del formulario newsletter */
+.newsletter-box {
+    background-color: #ffffff;              /* Fondo blanco */
+    border-radius: 1.5rem;                  /* Bordes redondeados */
+    border: 1px solid rgba(0, 0, 0, 0.04);  /* Borde suave */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06); /* Sombra suave */
+}
+
+/* Etiquetas de los inputs del formulario */
+.newsletter-box .form-label {
+    font-weight: 600;         /* Texto un poco más grueso */
+}
+
+/* Inputs del formulario */
+.newsletter-box .form-control {
+    border-radius: 0.75rem;               /* Bordes redondeados */
+    border: 1px solid rgba(0, 0, 0, 0.06);/* Borde suave */
+}
+
+/* Input en foco (cuando el usuario hace clic) */
+.newsletter-box .form-control:focus {
+    border-color: var(--color-main);                  /* Borde naranja */
+    box-shadow: 0 0 0 0.15rem rgba(255, 159, 67, 0.25);
+    /* Resplandor suave alrededor */
+}
+
+
+
+/* Estilo principal del footer */
+.footer-main {
+    background-color: #ffffff;              /* Fondo blanco */
+    border-top: 1px solid rgba(0, 0, 0, 0.06); /* Línea superior suave */
+}
+
+/* Links dentro del footer */
+.footer-link {
+    font-size: 0.9rem;          /* Texto algo pequeño */
+    color: var(--color-muted);  /* Color apagado */
+}
+
+/* Hover en los links del footer */
+.footer-link:hover {
+    color: var(--color-main);   /* Cambia al naranja principal */
+}
+
+/* =============================
+   RESPONSIVE AJUSTES EXTRA
+   ============================= */
+
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 575.98px) {
+    /* Disminuimos la altura mínima del hero para que no se sienta tan grande en móviles */
+    #hero {
+        min-height: 60vh; /* 60% del alto visible */
+    }
+
+    /* Reducimos un poco el tamaño de la tipografía principal en móviles */
+    #hero h1 {
+        font-size: 1.8rem; /* Tamaño de fuente más pequeño */
+    }
+}
+
+/* Ajuste extra de espacio para cuando la navbar es más alta en móviles */
+@media (max-width: 575.98px) {
+    body {
+        padding-top: 90px; /* Más espacio para que el hero no quede escondido bajo la navbar */
+    }
+}
+
+/* =============================
+   RECETA DEL DÍA
+   ============================= */
+
+.badge-receta-dia {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    background-color: rgba(255, 159, 67, .12);
+    color: var(--color-main-dark);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.featured-recipe-box {
+    background-color: #ffffff;
+    border-radius: 1.5rem;
+    padding: 1.8rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+}
+
+.featured-image-wrapper {
+    overflow: hidden;
+    border-radius: 1.2rem;
+}
+
+.featured-recipe-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.02);
+    transition: transform 0.2s ease;
+}
+
+.featured-recipe-box:hover .featured-recipe-img {
+    transform: scale(1.05);
+}

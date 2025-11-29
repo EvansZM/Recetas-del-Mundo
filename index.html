@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<!-- Indicamos que este documento usa HTML5 -->
+
+<html lang="es">
+<!-- Definimos el idioma del documento como español -->
+
+<head>
+    <!-- Cabecera del documento: configuración, estilos, título, etc. -->
+
+    <meta charset="UTF-8">
+    <!-- Codificación de caracteres en UTF-8 para soportar acentos y caracteres especiales -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Hace que el sitio sea responsive, se adapte al ancho de la pantalla -->
+
+    <title>Recetas del Mundo</title>
+    <!-- Título que aparece en la pestaña del navegador -->
+
+    <!-- CDN BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Cargamos los estilos de Bootstrap desde un CDN -->
+
+    <!-- ESTILOS PERSONALES -->
+    <link rel="stylesheet" href="./assets/styles.css">
+    <!-- Enlazamos nuestro archivo de estilos propios -->
+</head>
+
+<body>
+    <!-- Cuerpo de la página: todo lo visible para el usuario -->
+
+    <!-- ======= HEADER / NAVBAR ======= -->
+    <header>
+        <!-- Encabezado del sitio, contiene el menú de navegación -->
+
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top ">
+            <!-- Navbar de Bootstrap, expandible en pantallas grandes, fondo blanco, sombra ligera y fijo arriba -->
+
+            <div class="container">
+                <!-- Contenedor centrado de Bootstrap -->
+
+                <a class="navbar-brand d-flex align-items-center" href="#">
+                    <!-- Logo / nombre del sitio; link a la parte superior de la página -->
+
+                    <span class="logo-icon me-2">🍜</span>
+                    <!-- Icono kawaii de comida al lado del nombre -->
+
+                    <span class="fw-bold">Recetas del Mundo</span>
+                    <!-- Nombre del sitio en negrita -->
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <!-- Botón hamburguesa que aparece en pantallas pequeñas -->
+
+                    <span class="navbar-toggler-icon"></span>
+                    <!-- Icono del botón hamburguesa -->
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <!-- Contenedor de los links del menú que se colapsan en móviles -->
+
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <!-- Lista de ítems del menú; ms-auto empuja los elementos hacia la derecha -->
+
+                        <li class="nav-item">
+                            <!-- Ítem del menú -->
+
+                            <a class="nav-link active" aria-current="page" href="#hero">
+                                <!-- Link que lleva a la sección hero -->
+
+                                Inicio
+                                <!-- Texto del link -->
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <!-- Ítem del menú -->
+
+                            <a class="nav-link" href="#recetas">
+                                <!-- Link que lleva a la sección de recetas -->
+
+                                Recetas destacadas
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <!-- Ítem del menú -->
+
+                            <a class="nav-link" href="#viaje-sabores">
+                                <!-- Link que lleva a la sección de contenido/párrafos -->
+
+                                Viaje de sabores
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <!-- Ítem del menú -->
+
+                            <a class="nav-link" href="#newsletter">
+                                <!-- Link que lleva a la sección del formulario -->
+
+                                Newsletter
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ======= SECCIÓN HERO ======= -->
+    <section id="hero" class="d-flex align-items-center">
+        <!-- Sección de portada principal; d-flex + align-items-center para centrar verticalmente -->
+
+        <div class="container">
+            <!-- Contenedor centrado -->
+
+            <div class="row align-items-center">
+                <!-- Fila de Bootstrap; alineamos verticalmente el contenido -->
+
+                <div class="col-md-6">
+                    <!-- Columna izquierda: texto principal del hero -->
+
+                    <h1 class="display-5 fw-bold mb-3">
+                        <!-- Título grande de la sección -->
+
+                        Sabores de todo el mundo en un solo lugar
+                    </h1>
+
+                    <p class="lead mb-4">
+                        <!-- Párrafo introductorio más grande (lead) -->
+
+                        Explora recetas tradicionales de distintos países, descubre nuevos ingredientes
+                        y sorprende a todos con platos llenos de color y sabor.
+                    </p>
+
+                    <div class="d-flex flex-wrap gap-2">
+                        <!-- Contenedor flexible para los botones del hero -->
+
+                        <a href="#recetas" class="btn btn-main">
+                            <!-- Botón principal que lleva a la sección de recetas -->
+
+                            Ver recetas destacadas
+                        </a>
+
+                        <a href="#viaje-sabores" class="btn btn-outline-main">
+                            <!-- Botón secundario que lleva a la sección de texto -->
+
+                            Leer sobre el viaje culinario
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-md-6 mt-4 mt-md-0">
+                    <!-- Columna derecha: imagen decorativa -->
+
+                    <div class="hero-card">
+                        <!-- Contenedor con estilo de tarjeta para la imagen -->
+
+                        <img src="https://images.pexels.com/photos/1437267/pexels-photo-1437267.jpeg?auto=compress&cs=tinysrgb&w=800"
+                            alt="Platos de comida internacional" class="img-fluid rounded-4 hero-image">
+                        <!-- Imagen ilustrativa de comida internacional; img-fluid para que sea responsive -->
+
+                        <p class="hero-tag mt-3 mb-0">
+                            <!-- Texto pequeño debajo de la imagen para dar contexto -->
+
+                            Desde ramen japonés hasta tacos mexicanos, ¡el mundo cabe en tu cocina!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- === SECCIÓN RECETA DEL DÍA === -->
+    <section id="receta-dia" class="py-5 bg-light-green-alt">
+
+        <div class="container">
+
+            <div class="row justify-content-center mb-4">
+
+                <div class="col-lg-8 text-center">
+
+                    <span class="badge-receta-dia">
+                        ⭐ Receta del día
+                    </span>
+
+                    <h2 class="section-title mt-2">
+                        Cazuela Chilena Tradicional 🍲🇨🇱
+                    </h2>
+
+                    <p class="section-subtitle">
+                        Un plato calentito, sabroso y lleno de cariño. Perfecto para el invierno,
+                        para la familia o para cuando quieres sentirte en casa.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row align-items-center g-4 featured-recipe-box">
+
+                <div class="col-md-5">
+                    <div class="featured-image-wrapper">
+                        <img src="https://img-global.cpcdn.com/recipes/fadaee2fd7c899a6/640x640sq80/photo.webp"
+                            alt="Cazuela Chilena Tradicional" class="img-fluid rounded-4 featured-recipe-img">
+                    </div>
+                </div>
+
+                <div class="col-md-7">
+
+                    <h3 class="h5 fw-bold mb-3">
+                        Caldito reconfortante, verduras tiernitas y carne jugosa 
+                    </h3>
+
+                    <p class="mb-3">
+                        La cazuela es uno de los platos más representativos del campo chileno.
+                        Combina zapallo, papas, choclo y una carne suave que se deshace sola.
+                        La mezcla perfecta entre nutrición y sabor casero.
+                    </p>
+
+                    <div class="row">
+
+                        <div class="col-sm-7">
+                            <h4 class="h6 text-uppercase text-muted mb-2">
+                                Ingredientes clave
+                            </h4>
+
+                            <ul class="list-unstyled small mb-3">
+                                <li>• Carne de vacuno (pollo también sirve)</li>
+                                <li>• Papas</li>
+                                <li>• Zapallo camote</li>
+                                <li>• Choclo en trozo</li>
+                                <li>• Arroz o fideos opcionales</li>
+                            </ul>
+                        </div>
+
+                        <div class="col-sm-5">
+                            <h4 class="h6 text-uppercase text-muted mb-2">
+                                Datos rápidos
+                            </h4>
+
+                            <ul class="list-unstyled small mb-3">
+                                <li>⏱️ Tiempo: 55 min</li>
+                                <li>👨‍🍳 Dificultad: Fácil</li>
+                                <li>📍 Origen: Chile</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="d-flex flex-wrap gap-2">
+                        <a href="#recetas" class="btn btn-main btn-sm">
+                            Ver todas las recetas
+                        </a>
+
+                        <a href="#" class="btn btn-outline-main btn-sm">
+                            Ver receta completa
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ======= MAIN PRINCIPAL ======= -->
+    <main>
+        <!-- Contenido principal de la página -->
+
+        <!-- === SECCIÓN DE RECETAS DESTACADAS (CARDS) === -->
+        <section id="recetas" class="py-5">
+            <!-- Sección con padding vertical (py-5) para respirar -->
+
+            <div class="container">
+                <!-- Contenedor centrado -->
+
+                <div class="row mb-4 text-center">
+                    <!-- Fila para el título de la sección -->
+
+                    <div class="col">
+                        <!-- Columna única -->
+
+                        <h2 class="section-title">
+                            <!-- Título estilizado de sección -->
+
+                            Recetas destacadas del mundo
+                        </h2>
+
+                        <p class="section-subtitle ">
+                            <!-- Subtítulo explicando la sección -->
+
+                            Una pequeña probadita de lo que puedes encontrar: sabores de Asia, Europa
+                            y América en tres platos imperdibles.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Fila para las tarjetas, g-4 agrega espacio (gutters) entre columnas -->
+
+                    <div class="col-md-4">
+                        <!-- Primera tarjeta en una columna: en desktop ocupa 4/12 = 1/3 del ancho -->
+
+                        <article class="card recipe-card h-100">
+                            <!-- Tarjeta de Bootstrap + clase personalizada; h-100 para que todas tengan misma altura -->
+
+                            <img src="https://www.orientalmarket.es/wp-content/uploads/2016/07/ramen-1024x683.jpeg"
+                                class="card-img-top" alt="Ramen japonés">
+                            <!-- Imagen superior de la tarjeta -->
+
+                            <div class="card-body d-flex flex-column">
+                                <!-- Cuerpo de la tarjeta; d-flex + flex-column para acomodar contenido vertical -->
+
+                                <h5 class="card-title">
+                                    <!-- Título de la receta -->
+
+                                    Ramen japonés tradicional
+                                </h5>
+
+                                <p class="card-text flex-grow-1">
+                                    <!-- Descripción corta de la receta; flex-grow-1 empuja el botón hacia abajo -->
+
+                                    Caldo profundo, fideos firmes y toppings llenos de umami.
+                                    Una sopa que abraza el alma en cada cucharada.
+                                </p>
+
+                                <a href="#" class="btn btn-sm btn-main mt-2">
+                                    <!-- Botón para "ver más" de la receta -->
+
+                                    Ver receta completa
+                                </a>
+                            </div>
+
+                            <div class="card-footer small text-muted">
+                                <!-- Pie de la tarjeta con texto más pequeño -->
+
+                                Japón • Tiempo: 45 min
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-4">
+                        <!-- Segunda tarjeta en columna -->
+
+                        <article class="card recipe-card h-100">
+                            <!-- Tarjeta de receta -->
+
+                            <img src="https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg?auto=compress&cs=tinysrgb&w=800"
+                                class="card-img-top" alt="Pasta italiana">
+                            <!-- Imagen superior de la tarjeta -->
+
+                            <div class="card-body d-flex flex-column">
+                                <!-- Cuerpo de la tarjeta -->
+
+                                <h5 class="card-title">
+                                    <!-- Título de la receta -->
+
+                                    Pasta al pesto genovés
+                                </h5>
+
+                                <p class="card-text flex-grow-1">
+                                    <!-- Descripción de la receta -->
+
+                                    Salsa de albahaca fresca, piñones y queso parmesano.
+                                    Simple, aromática y perfecta para cualquier día.
+                                </p>
+
+                                <a href="#" class="btn btn-sm btn-main mt-2">
+                                    <!-- Botón de acción -->
+
+                                    Ver receta completa
+                                </a>
+                            </div>
+
+                            <div class="card-footer small text-muted">
+                                <!-- Pie de tarjeta -->
+
+                                Italia • Tiempo: 25 min
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-4">
+                        <!-- Tercera tarjeta en columna -->
+
+                        <article class="card recipe-card h-100">
+                            <!-- Tarjeta de receta -->
+
+                            <img src="https://www.pequerecetas.com/wp-content/uploads/2020/10/tacos-mexicanos.jpg"
+                                class="card-img-top" alt="Tacos mexicanos">
+                            <!-- Imagen superior de la tarjeta -->
+
+                            <div class="card-body d-flex flex-column">
+                                <!-- Cuerpo de la tarjeta -->
+
+                                <h5 class="card-title">
+                                    <!-- Título de la receta -->
+
+                                    Tacos de carnitas mexicanas
+                                </h5>
+
+                                <p class="card-text flex-grow-1">
+                                    <!-- Descripción de la receta -->
+
+                                    Tortillas suaves, carne jugosa y salsas intensas.
+                                    Perfectos para compartir y llenar la mesa de color.
+                                </p>
+
+                                <a href="#" class="btn btn-sm btn-main mt-2">
+                                    <!-- Botón de acción -->
+
+                                    Ver receta completa
+                                </a>
+                            </div>
+
+                            <div class="card-footer small text-muted">
+                                <!-- Pie de tarjeta -->
+
+                                México • Tiempo: 60 min
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- === SECCIÓN CARRUSEL === -->
+        <section id="carrusel-recetas" class="py-5 bg-light-green-alt">
+            <!-- Sección del carrusel, con un fondo ligeramente distinto -->
+
+            <div class="container">
+                <!-- Contenedor centrado -->
+
+                <div class="row mb-4 text-center">
+                    <!-- Fila para el título -->
+
+                    <div class="col">
+                        <!-- Columna única -->
+
+                        <h2 class="section-title">
+                            <!-- Título de sección -->
+
+                            Un pequeño tour visual
+                        </h2>
+
+                        <p class="section-subtitle">
+                            <!-- Subtítulo -->
+
+                            Inspírate con algunos platos de distintas culturas y anótalos
+                            para tu próximo experimento en la cocina.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Carrusel SIN auto-slide (quitamos data-bs-ride) -->
+                <div id="carouselRecetas" class="carousel slide">
+                    <!-- Carrusel de Bootstrap con id propio -->
+
+                    <div class="carousel-indicators">
+                        <!-- Botones inferiores para cambiar de slide -->
+
+                        <button type="button" data-bs-target="#carouselRecetas" data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Slide 1"></button>
+                        <!-- Indicador del primer slide, activo -->
+
+                        <button type="button" data-bs-target="#carouselRecetas" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <!-- Indicador del segundo slide -->
+
+                        <button type="button" data-bs-target="#carouselRecetas" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                        <!-- Indicador del tercer slide -->
+                    </div>
+
+                    <div class="carousel-inner rounded-4 overflow-hidden">
+                        <!-- Contenedor interno del carrusel; rounded-4 para bordes redondeados -->
+
+                        <div class="carousel-item active">
+                            <!-- Primer slide del carrusel, marcado como activo -->
+
+                            <img src="https://saposyprincesas.elmundo.es/assets/2016/04/comida-asiatica.jpg/1200/webp"
+                                class="d-block w-100 img-fluid" alt="Mesa con comida asiática">
+                            <!-- Imagen del slide, ocupa todo el ancho -->
+
+                            <div class="carousel-caption d-none d-md-block">
+                                <!-- Texto sobre la imagen, visible desde tamaño md en adelante -->
+
+                                <h5>Sabores de Asia</h5>
+                                <!-- Título del slide -->
+
+                                <p>Ramen, dumplings, curry y más delicias llenas de especias.</p>
+                                <!-- Descripción corta -->
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <!-- Segundo slide -->
+
+                            <img src="https://images.pexels.com/photos/1437268/pexels-photo-1437268.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                                class="d-block w-100 img-fluid" alt="Mesa con comida mediterránea">
+                            <!-- Imagen del slide -->
+
+                            <div class="carousel-caption d-none d-md-block">
+                                <!-- Texto sobre la imagen -->
+
+                                <h5>Toque mediterráneo</h5>
+                                <!-- Título del slide -->
+
+                                <p>Platos frescos, coloridos y cargados de aceite de oliva.</p>
+                                <!-- Descripción corta -->
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <!-- Tercer slide -->
+
+                            <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90oy1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                class="d-block w-100 img-fluid" alt="Hamburguesas y papas fritas">
+                            <!-- Imagen del slide -->
+
+                            <div class="carousel-caption d-none d-md-block">
+                                <!-- Texto sobre la imagen -->
+
+                                <h5>Comida callejera</h5>
+                                <!-- Título del slide -->
+
+                                <p>Bites rápidos, sabrosos y perfectos para compartir.</p>
+                                <!-- Descripción corta -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Botón para ir al slide anterior -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselRecetas"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <!-- Icono de flecha izquierda -->
+                        <span class="visually-hidden">Anterior</span>
+                        <!-- Texto solo visible para lectores de pantalla -->
+                    </button>
+
+                    <!-- Botón para ir al siguiente slide -->
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselRecetas"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <!-- Icono de flecha derecha -->
+                        <span class="visually-hidden">Siguiente</span>
+                        <!-- Texto solo para lectores de pantalla -->
+                    </button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- === SECCIÓN TEXTO / CONTENIDO === -->
+        <section id="viaje-sabores" class="py-5">
+            <!-- Sección con texto explicativo / de contenido -->
+
+            <div class="container">
+                <!-- Contenedor centrado -->
+
+                <div class="row align-items-center g-4">
+                    <!-- Fila con columnas alineadas verticalmente y con espacio entre ellas -->
+
+                    <div class="col-md-6">
+                        <!-- Columna izquierda -->
+
+                        <h2 class="section-title">
+                            <!-- Título de sección -->
+
+                            Un viaje de sabores sin salir de casa
+                        </h2>
+
+                        <p>
+                            <!-- Primer párrafo descriptivo -->
+
+                            Cocinar recetas de otros países es como viajar con el paladar. Cada plato
+                            cuenta una historia: de su gente, su clima, sus tradiciones y hasta sus fiestas.
+                        </p>
+
+                        <p>
+                            <!-- Segundo párrafo -->
+
+                            En esta página puedes usar las recetas como excusa perfecta para aprender
+                            cultura, practicar técnicas nuevas y sorprender a tus amigos con menús temáticos.
+                        </p>
+
+                        <p class="mb-0">
+                            <!-- Último párrafo de esta columna -->
+
+                            Empieza con algo sencillo, prueba sabores nuevos de a poco
+                            y, lo más importante, diviértete en el proceso. Si sale feo, siempre puedes llamarlo
+                            “versión experimental” y reírte un rato 😆.
+                        </p>
+                    </div>
+
+                    <div class="col-md-6">
+                        <!-- Columna derecha -->
+
+                        <div class="info-box p-4 h-100">
+                            <!-- Caja con fondo y borde suave para destacar info -->
+
+                            <h3 class="h5 mb-3">
+                                <!-- Subtítulo de la caja -->
+
+                                Tips rápidos para tus primeras recetas internacionales
+                            </h3>
+
+                            <ul class="mb-0">
+                                <!-- Lista de tips -->
+
+                                <li>
+                                    Lee toda la receta antes de empezar para no llevarte sorpresas.
+                                </li>
+
+                                <li>
+                                    Ten todos los ingredientes listos y medidos (mise en place pro 😎).
+                                </li>
+
+                                <li>
+                                    Si no encuentras un ingrediente, busca equivalentes locales.
+                                </li>
+
+                                <li>
+                                    Empieza por recetas con pocos pasos y pocos ingredientes.
+                                </li>
+
+                                <li>
+                                    Toma fotos del “antes y después” para ver tu progreso.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- === SECCIÓN NEWSLETTER / FORMULARIO === -->
+        <section id="newsletter" class="py-5 bg-light-green-alt">
+            <!-- Sección con fondo diferente para el formulario -->
+
+            <div class="container">
+                <!-- Contenedor centrado -->
+
+                <div class="row justify-content-center">
+                    <!-- Fila con contenido centrado horizontalmente -->
+
+                    <div class="col-lg-8">
+                        <!-- Columna con ancho máximo de 8/12 en pantallas grandes -->
+
+                        <div class="newsletter-box p-4 p-md-5">
+                            <!-- Caja estilizada para el formulario -->
+
+                            <h2 class="section-title text-center mb-3">
+                                <!-- Título de sección centrado -->
+
+                                Recibe nuevas recetas en tu bandeja
+                            </h2>
+
+                            <p class="text-center mb-4">
+                                <!-- Párrafo explicativo, centrado -->
+
+                                Suscríbete al newsletter y recibe cada semana recetas de un país distinto,
+                                ideas de menús temáticos y tips de cocina fáciles de aplicar.
+                            </p>
+
+                            <form>
+                                <!-- Formulario (solo interfaz, sin envío real todavía) -->
+
+                                <div class="row g-3">
+                                    <!-- Fila con espacio entre elementos del formulario -->
+
+                                    <div class="col-md-6">
+                                        <!-- Columna para el campo nombre -->
+
+                                        <label for="nombre" class="form-label">
+                                            <!-- Etiqueta del input nombre -->
+
+                                            Nombre
+                                        </label>
+
+                                        <input type="text" class="form-control" id="nombre" placeholder="Tu nombre">
+                                        <!-- Campo de texto para nombre -->
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <!-- Columna para el campo correo -->
+
+                                        <label for="email" class="form-label">
+                                            <!-- Etiqueta del input email -->
+
+                                            Correo electrónico
+                                        </label>
+
+                                        <input type="email" class="form-control" id="email"
+                                            placeholder="tucorreo@ejemplo.com">
+                                        <!-- Campo de texto para email -->
+                                    </div>
+
+                                    <div class="col-12">
+                                        <!-- Columna completa para el checkbox -->
+
+                                        <div class="form-check">
+                                            <!-- Contenedor del checkbox -->
+
+                                            <input class="form-check-input" type="checkbox" id="acepto">
+                                            <!-- Checkbox de aceptación -->
+
+                                            <label class="form-check-label" for="acepto">
+                                                <!-- Etiqueta del checkbox -->
+
+                                                Acepto recibir correos con recetas y tips de cocina.
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-12 text-center">
+                                        <!-- Columna para el botón, centrado -->
+
+                                        <button type="submit" class="btn btn-main">
+                                            <!-- Botón para enviar el formulario -->
+
+                                            Suscribirme
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ======= FOOTER ======= -->
+    <footer class="py-4 footer-main">
+        <!-- Pie de página con padding vertical -->
+
+        <div class="container">
+            <!-- Contenedor centrado -->
+
+            <div class="row align-items-center">
+                <!-- Fila con elementos alineados verticalmente -->
+
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <!-- Columna izquierda: texto de copyright -->
+
+                    <p class="mb-0 small">
+                        <!-- Párrafo pequeño sin margen inferior -->
+
+                        &copy; 2025 Recetas del Mundo. Hecho con cariño y mucho hambre por Evanny Zapata 🍽️.
+                    </p>
+                    <p class="text-light">Pienso en ti amado gemelo</p>
+                </div>
+
+                <div class="col-md-6 text-center text-md-end">
+                    <!-- Columna derecha: enlaces simples -->
+
+                    <a href="#hero" class="footer-link me-3">
+                        <!-- Link al inicio -->
+
+                        Volver arriba
+                    </a>
+
+                    <a href="#" class="footer-link me-3">
+                        <!-- Link ficticio de contacto -->
+
+                        Contacto
+                    </a>
+
+                    <a href="#" class="footer-link">
+                        <!-- Link ficticio de redes -->
+
+                        Instagram de comida 😋
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CDN JS BOOTSTRAP -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+        </script>
+    <!-- Cargamos el JS de Bootstrap para que funcionen el navbar y el carrusel -->
+
+    <!-- JS FUNCIONES PERSONALES -->
+    <script src="./assets/main.js"></script>
+
+</body>
+
+</html>
